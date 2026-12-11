@@ -241,7 +241,9 @@ export const content = {
     footer: {
       tagline: 'Technology that works for your business.',
       rights: 'All rights reserved.',
+      privacy: 'Privacy policy',
     },
+    skipToContent: 'Skip to content',
     mobileBar: { call: 'Call', whatsapp: 'WhatsApp', assess: 'Free assessment' },
     whatsappText: 'Hello, I’d like to ask about your IT services.',
   },
@@ -478,7 +480,9 @@ export const content = {
     footer: {
       tagline: 'تقنية تعمل لصالح أعمالك.',
       rights: 'جميع الحقوق محفوظة.',
+      privacy: 'سياسة الخصوصية',
     },
+    skipToContent: 'انتقل إلى المحتوى',
     mobileBar: { call: 'اتصال', whatsapp: 'واتساب', assess: 'تقييم مجاني' },
     whatsappText: 'مرحبًا، أود الاستفسار عن خدماتكم التقنية.',
   },
