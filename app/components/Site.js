@@ -71,9 +71,12 @@ export default function Site({ locale }) {
 
   return (
     <>
+      <a href="#main" className="skip-link">
+        {t.skipToContent}
+      </a>
       <Header t={t} />
 
-      <main className="pb-20 lg:pb-0">
+      <main id="main" tabIndex={-1} className="pb-20 lg:pb-0">
         {/* HERO */}
         <section className="relative overflow-hidden bg-navy text-white">
           <div className="circuit-bg absolute inset-0" aria-hidden="true" />
@@ -405,9 +408,14 @@ export default function Site({ locale }) {
           </div>
         </div>
         <div className="border-t border-white/10">
-          <p className="mx-auto max-w-7xl px-4 py-5 text-xs text-white/50 sm:px-6">
-            © 2026 {t.legalName}. {t.footer.rights}
-          </p>
+          <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-5 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+            <p>
+              © 2026 {t.legalName}. {t.footer.rights}
+            </p>
+            <a href={isAr ? '/ar/privacy' : '/privacy'} className="hover:text-white">
+              {t.footer.privacy}
+            </a>
+          </div>
         </div>
       </footer>
 
