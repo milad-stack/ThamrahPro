@@ -15,6 +15,7 @@ export function privacyMetadata(locale) {
       languages: { en: '/privacy', ar: '/ar/privacy', 'x-default': '/privacy' },
     },
     openGraph: { type: 'website', url: `${SITE_URL}${path}`, siteName: 'Thamrah Pro', title: p.metaTitle, description: p.metaDescription },
+    twitter: { card: 'summary', title: p.metaTitle, description: p.metaDescription },
     robots: { index: true, follow: true },
   };
 }
