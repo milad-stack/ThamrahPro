@@ -2,6 +2,7 @@
 import { useEffect, useState } from 'react';
 import { Check } from 'lucide-react';
 import { CONTACT } from '../content';
+import { trackEvent } from '../analytics';
 
 const empty = { name: '', company: '', email: '', phone: '', service: 'assessment', message: '', website: '' };
 
@@ -37,6 +38,7 @@ export default function ContactForm({ t, lang }) {
       });
       if (!res.ok) throw new Error('failed');
       setStatus('sent');
+      trackEvent('generate_lead', { form: 'contact', service: form.service, language: lang });
       setForm(empty);
     } catch {
       setStatus('error');
